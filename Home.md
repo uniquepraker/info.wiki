@@ -10,6 +10,9 @@ Welcome to the info wiki!
 3.netty
   https://www.jianshu.com/p/0d0eece6d467
 
+4.rocketmq
+  https://fdx321.github.io/2017/08/16/%E3%80%90RocketMQ%E6%BA%90%E7%A0%81%E5%AD%A6%E4%B9%A0%E3%80%911-%E6%80%BB%E4%BD%93%E6%9E%B6%E6%9E%84/
+
 
 博客：
 1.http://xiajunhust.github.io/
