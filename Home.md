@@ -27,5 +27,8 @@ Welcome to the info wiki!
 数据库：
 http://hedengcheng.com/?p=771
 
+linux:
+http://einverne.github.io/post/2018/02/find-command.html
+
 
 swagger/gatling
